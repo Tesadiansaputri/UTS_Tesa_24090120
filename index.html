@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="login-wrapper">
+        <!-- Left Image Section -->
+        <div class="login-left">
+            <img src="img/gambarilustration.jpg" alt="Illustration" class="login-img">
+        </div>
+
+        <!-- Right Form Section -->
+        <div class="login-right">
+            <h1>Welcome Back!</h1>
+
+            <form id="loginForm" class="login-form">
+
+                <div class="input-group">
+                    <span class="icon">📧</span>
+                    <input type="email" id="email" placeholder="Email Address">
+                </div>
+
+                <div class="input-group">
+                    <span class="icon">🔒</span>
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+
+                <p class="forgot">Forgot Password?</p>
+
+                <button type="submit" class="btn-login">Login</button>
+
+                <div class="divider">Or</div>
+
+                <div class="social-login">
+                    <button type="button" class="google-btn">Google</button>
+                    <button type="button" class="facebook-btn">Facebook</button>
+                </div>
+
+                <p class="signup-text">Don’t have an account? <span>Sign Up</span></p>
+
+                <p id="errorMsg" class="error"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
